@@ -1,6 +1,6 @@
 ## Hi
 
-I'm TMTime. I make games, animations and projetcs that get abandoned after a month.
+I'm TMTime. I make lots of stuff.
 
 - I am currently learning C#
 - How do you create actually good buoyancy physics using Crest 5?
